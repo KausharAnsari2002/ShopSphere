@@ -1,0 +1,45 @@
+
+.home {
+    min-height: 70vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 40px 20px;
+    background-color: #f8fafc;
+}
+
+.home h1 {
+    font-size: 42px;
+    color: #0f172a;
+    margin-bottom: 15px;
+}
+
+.home p {
+    font-size: 18px;
+    color: #64748b;
+}
+
+@media (max-width: 600px) {
+    .home h1 {
+        font-size: 30px;
+    }
+
+    .home p {
+        font-size: 16px;
+    }
+}
+.shop-btn {
+    margin-top: 25px;
+    padding: 12px 30px;
+    background-color: #2563eb;
+    color: white;
+    border-radius: 6px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.shop-btn:hover {
+    background-color: #1d4ed8;
+}

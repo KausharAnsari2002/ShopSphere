@@ -1,0 +1,434 @@
+
+/* ========================================
+   ADMIN MANAGEMENT - MAIN CONTAINER
+======================================== */
+
+.admin-management {
+    width: 100%;
+    padding: 25px;
+    color: #1f2937;
+    box-sizing: border-box;
+}
+
+.admin-management * {
+    box-sizing: border-box;
+}
+
+/* ========================================
+   HEADER
+======================================== */
+
+.admin-management-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 25px;
+    flex-wrap: wrap;
+}
+
+.admin-management-header h1 {
+    font-size: 27px;
+    font-weight: 700;
+    color: #111827;
+    margin: 0 0 7px;
+}
+
+.admin-management-header p {
+    font-size: 14px;
+    color: #6b7280;
+    margin: 0;
+}
+
+/* ========================================
+   TOOLBAR
+======================================== */
+
+.admin-toolbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+}
+
+.admin-toolbar h3 {
+    font-size: 18px;
+    margin: 0;
+    color: #111827;
+}
+
+.admin-search-input {
+    width: 280px;
+    max-width: 100%;
+    padding: 11px 14px;
+    border: 1px solid #d1d5db;
+    border-radius: 7px;
+    outline: none;
+    font-size: 14px;
+    background: #fff;
+}
+
+.admin-search-input:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+/* ========================================
+   BUTTONS
+======================================== */
+
+.admin-primary-btn,
+.admin-secondary-btn,
+.admin-danger-btn,
+.admin-edit-btn {
+    padding: 9px 14px;
+    border: none;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s ease;
+    white-space: nowrap;
+}
+
+.admin-primary-btn {
+    background: #2563eb;
+    color: #fff;
+}
+
+.admin-primary-btn:hover {
+    background: #1d4ed8;
+}
+
+.admin-secondary-btn {
+    background: #e5e7eb;
+    color: #1f2937;
+}
+
+.admin-secondary-btn:hover {
+    background: #d1d5db;
+}
+
+.admin-danger-btn {
+    background: #fee2e2;
+    color: #dc2626;
+}
+
+.admin-danger-btn:hover {
+    background: #fecaca;
+}
+
+.admin-edit-btn {
+    background: #dbeafe;
+    color: #1d4ed8;
+}
+
+.admin-edit-btn:hover {
+    background: #bfdbfe;
+}
+
+.admin-primary-btn:disabled,
+.admin-secondary-btn:disabled,
+.admin-danger-btn:disabled,
+.admin-edit-btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+/* ========================================
+   ALERTS
+======================================== */
+
+.admin-alert {
+    padding: 13px 16px;
+    border-radius: 7px;
+    margin-bottom: 18px;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.admin-alert-error {
+    background: #fee2e2;
+    color: #b91c1c;
+    border: 1px solid #fecaca;
+}
+
+.admin-alert-success {
+    background: #dcfce7;
+    color: #15803d;
+    border: 1px solid #bbf7d0;
+}
+
+/* ========================================
+   TABLE CONTAINER
+======================================== */
+
+.admin-table-container {
+    width: 100%;
+    overflow-x: auto;
+    background: #fff;
+    border: 1px solid #e5e7eb;
+    border-radius: 10px;
+}
+
+.admin-table {
+    width: 100%;
+    min-width: 750px;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.admin-table thead {
+    background: #f9fafb;
+}
+
+.admin-table th {
+    padding: 15px;
+    font-size: 13px;
+    font-weight: 700;
+    color: #4b5563;
+    border-bottom: 1px solid #e5e7eb;
+    white-space: nowrap;
+}
+
+.admin-table td {
+    padding: 14px 15px;
+    font-size: 14px;
+    color: #374151;
+    border-bottom: 1px solid #f1f5f9;
+    vertical-align: middle;
+}
+
+.admin-table tbody tr:hover {
+    background: #f9fafb;
+}
+
+.admin-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+/* ========================================
+   TABLE ACTIONS
+======================================== */
+
+.admin-table-actions {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.admin-table-actions select {
+    padding: 8px 10px;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+    background: #fff;
+    color: #374151;
+    font-size: 13px;
+    cursor: pointer;
+    outline: none;
+    min-width: 85px;
+}
+
+.admin-table-actions select:focus {
+    border-color: #2563eb;
+}
+
+.admin-table-actions select:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+/* ========================================
+   STATUS BADGES
+======================================== */
+
+.admin-status {
+    display: inline-block;
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: capitalize;
+    white-space: nowrap;
+}
+
+.admin-status-active {
+    background: #dcfce7;
+    color: #15803d;
+}
+
+.admin-status-pending {
+    background: #fef3c7;
+    color: #b45309;
+}
+
+/* ========================================
+   PRODUCT IMAGE
+======================================== */
+
+.admin-product-image {
+    width: 48px;
+    height: 48px;
+    object-fit: contain;
+    border-radius: 6px;
+    background: #f9fafb;
+}
+
+/* ========================================
+   FORMS
+======================================== */
+
+.admin-form-card {
+    padding: 24px;
+    background: #fff;
+    border: 1px solid #e5e7eb;
+    border-radius: 10px;
+    margin-bottom: 25px;
+}
+
+.admin-form-card h2 {
+    margin: 0 0 22px;
+    font-size: 20px;
+    color: #111827;
+}
+
+.admin-form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.admin-form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.admin-form-group.full-width {
+    grid-column: 1 / -1;
+}
+
+.admin-form-group label {
+    font-size: 13px;
+    font-weight: 600;
+    color: #374151;
+}
+
+.admin-form-group input,
+.admin-form-group textarea,
+.admin-form-group select {
+    width: 100%;
+    padding: 11px 13px;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+    outline: none;
+    font-size: 14px;
+    background: #fff;
+    color: #111827;
+}
+
+.admin-form-group textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+.admin-form-group input:focus,
+.admin-form-group textarea:focus,
+.admin-form-group select:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.08);
+}
+
+.admin-form-actions {
+    display: flex;
+    gap: 10px;
+    margin-top: 22px;
+    flex-wrap: wrap;
+}
+
+/* ========================================
+   LOADING
+======================================== */
+
+.admin-loading {
+    padding: 40px 20px;
+    text-align: center;
+    color: #6b7280;
+    font-size: 15px;
+}
+
+/* ========================================
+   EMPTY STATE
+======================================== */
+
+.admin-empty-state {
+    padding: 30px;
+    text-align: center;
+    color: #9ca3af;
+    font-size: 14px;
+}
+
+/* ========================================
+   RESPONSIVE DESIGN
+======================================== */
+
+@media (max-width: 768px) {
+
+    .admin-management {
+        padding: 15px;
+    }
+
+    .admin-management-header h1 {
+        font-size: 23px;
+    }
+
+    .admin-toolbar {
+        align-items: stretch;
+    }
+
+    .admin-search-input {
+        width: 100%;
+    }
+
+    .admin-form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .admin-form-group.full-width {
+        grid-column: auto;
+    }
+
+    .admin-form-card {
+        padding: 17px;
+    }
+
+    .admin-table {
+        min-width: 850px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .admin-management {
+        padding: 12px;
+    }
+
+    .admin-management-header {
+        align-items: flex-start;
+    }
+
+    .admin-form-actions {
+        flex-direction: column;
+    }
+
+    .admin-form-actions button {
+        width: 100%;
+    }
+
+    .admin-table-actions {
+        gap: 6px;
+    }
+}

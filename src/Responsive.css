@@ -1,0 +1,278 @@
+
+/* =====================================
+   SHOPSPHERE - RESPONSIVE CSS
+   Mobile, Tablet & Desktop
+===================================== */
+
+/* Global responsive settings */
+* {
+    box-sizing: border-box;
+}
+
+html,
+body {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
+}
+
+img,
+video {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Prevent content overflow */
+main,
+section,
+.container,
+.products-container,
+.admin-content,
+.checkout-container {
+    max-width: 100%;
+}
+
+/* Responsive product grids */
+.product-grid,
+.products-grid,
+.products-list,
+.admin-products-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 20px;
+}
+
+/* Product images */
+.product-card img,
+.product-image img {
+    max-width: 100%;
+    object-fit: contain;
+}
+
+/* Tables */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+/* =====================================
+   TABLET - 1024px
+===================================== */
+
+@media (max-width: 1024px) {
+
+    .product-grid,
+    .products-grid,
+    .products-list,
+    .admin-products-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .container,
+    .products-container,
+    .checkout-container {
+        width: 95%;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .admin-content {
+        padding: 20px;
+    }
+
+    .admin-sidebar {
+        width: 220px;
+    }
+
+}
+
+/* =====================================
+   TABLET / SMALL DEVICES - 768px
+===================================== */
+
+@media (max-width: 768px) {
+
+    .product-grid,
+    .products-grid,
+    .products-list,
+    .admin-products-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 15px;
+    }
+
+    .container,
+    .products-container,
+    .checkout-container {
+        width: 100%;
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+
+    /* Navbar */
+    .navbar-container {
+        flex-wrap: wrap;
+    }
+
+    .nav-links,
+    .navbar-links {
+        gap: 12px;
+    }
+
+    /* Admin layout */
+    .admin-layout {
+        flex-direction: column;
+    }
+
+    .admin-sidebar {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .admin-content {
+        width: 100%;
+        padding: 15px;
+    }
+
+    /* Checkout */
+    .checkout-container,
+    .checkout-content {
+        display: flex;
+        flex-direction: column;
+    }
+
+    /* Forms */
+    .form-container,
+    .auth-container {
+        width: 100%;
+        max-width: 100%;
+        padding: 20px;
+    }
+
+    /* Order details */
+    .order-details,
+    .order-summary {
+        width: 100%;
+    }
+
+    /* Tables can scroll horizontally */
+    .table-container,
+    .admin-table-container {
+        width: 100%;
+        overflow-x: auto;
+    }
+
+}
+
+/* =====================================
+   MOBILE - 480px
+===================================== */
+
+@media (max-width: 480px) {
+
+    .product-grid,
+    .products-grid,
+    .products-list,
+    .admin-products-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+
+    h2 {
+        font-size: 20px;
+    }
+
+    h3 {
+        font-size: 17px;
+    }
+
+    p {
+        font-size: 14px;
+    }
+
+    button,
+    .btn {
+        max-width: 100%;
+    }
+
+    input,
+    select,
+    textarea {
+        max-width: 100%;
+        font-size: 16px;
+    }
+
+    .container,
+    .products-container,
+    .checkout-container {
+        padding-left: 10px;
+        padding-right: 10px;
+    }
+
+    .product-card {
+        min-width: 0;
+    }
+
+    .product-card img {
+        width: 100%;
+        height: auto;
+    }
+
+    .cart-container,
+    .checkout-content,
+    .order-details {
+        width: 100%;
+        padding: 10px;
+    }
+
+    .admin-content {
+        padding: 10px;
+    }
+
+    .admin-sidebar {
+        padding: 10px;
+    }
+
+    .reports-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .table-container,
+    .admin-table-container {
+        overflow-x: auto;
+    }
+
+    table {
+        min-width: 600px;
+    }
+
+}
+
+/* =====================================
+   EXTRA SMALL MOBILE - 360px
+===================================== */
+
+@media (max-width: 360px) {
+
+    .product-grid,
+    .products-grid,
+    .products-list,
+    .admin-products-grid {
+        grid-template-columns: 1fr;
+    }
+
+    h1 {
+        font-size: 21px;
+    }
+
+    .container,
+    .products-container {
+        padding-left: 8px;
+        padding-right: 8px;
+    }
+
+}

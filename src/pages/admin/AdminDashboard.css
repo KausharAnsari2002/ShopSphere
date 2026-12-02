@@ -1,0 +1,382 @@
+
+.admin-dashboard {
+    width: 100%;
+    color: #111827;
+}
+
+/* Heading */
+
+.dashboard-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.dashboard-heading h1 {
+    font-size: 28px;
+    margin: 0 0 8px;
+    font-weight: 700;
+}
+
+.dashboard-heading p {
+    margin: 0;
+    color: #6b7280;
+    font-size: 15px;
+}
+
+
+/* Statistics Cards */
+
+.dashboard-stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+    margin-bottom: 30px;
+}
+
+.dashboard-card {
+    background: #fff;
+    padding: 25px 20px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.05);
+    transition: 0.3s;
+}
+
+.dashboard-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.09);
+}
+
+.dashboard-card-icon {
+    width: 55px;
+    height: 55px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 25px;
+    border-radius: 12px;
+}
+
+.dashboard-card p {
+    margin: 0 0 8px;
+    font-size: 14px;
+    color: #6b7280;
+}
+
+.dashboard-card h2 {
+    margin: 0;
+    font-size: 25px;
+    font-weight: 700;
+}
+
+/* Card Colors */
+
+.products-card .dashboard-card-icon {
+    background: #dbeafe;
+}
+
+.orders-card .dashboard-card-icon {
+    background: #fef3c7;
+}
+
+.users-card .dashboard-card-icon {
+    background: #ede9fe;
+}
+
+.revenue-card .dashboard-card-icon {
+    background: #d1fae5;
+}
+
+
+/* Bottom Sections */
+
+.dashboard-bottom {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr;
+    gap: 22px;
+}
+
+.dashboard-info-card {
+    background: #fff;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.05);
+}
+
+.dashboard-info-card h3 {
+    font-size: 19px;
+    margin: 0 0 10px;
+}
+
+.dashboard-info-card p {
+    color: #6b7280;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.dashboard-info-card ul {
+    padding-left: 20px;
+    margin: 0;
+}
+
+.dashboard-info-card li {
+    padding: 7px 0;
+    color: #374151;
+    font-size: 14px;
+}
+
+.dashboard-info-card a {
+    display: block;
+    color: #2563eb;
+    text-decoration: none;
+    font-weight: 600;
+    margin: 15px 0;
+}
+
+.dashboard-info-card a:hover {
+    color: #1d4ed8;
+}
+
+
+/* Responsive */
+
+@media (max-width: 1100px) {
+
+    .dashboard-stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 650px) {
+
+    .dashboard-heading h1 {
+        font-size: 22px;
+    }
+
+    .dashboard-stats {
+        grid-template-columns: 1fr;
+    }
+
+    .dashboard-bottom {
+        grid-template-columns: 1fr;
+    }
+
+    .dashboard-card {
+        padding: 20px;
+    }
+
+}
+
+
+/* Dashboard Chart & Recent Orders */
+
+.dashboard-chart-card,
+.dashboard-recent-orders {
+    background: #fff;
+    padding: 25px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.05);
+}
+
+.dashboard-section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.dashboard-section-heading h3 {
+    margin: 0 0 7px;
+    font-size: 19px;
+}
+
+.dashboard-section-heading p {
+    margin: 0;
+    font-size: 14px;
+    color: #6b7280;
+}
+
+.dashboard-section-heading > span {
+    background: #dbeafe;
+    color: #2563eb;
+    padding: 8px 13px;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+/* Monthly Sales Chart */
+
+.monthly-chart {
+    display: flex;
+    justify-content: space-around;
+    align-items: flex-end;
+    height: 260px;
+    gap: 12px;
+    border-bottom: 1px solid #e5e7eb;
+    padding-top: 20px;
+}
+
+.chart-item {
+    flex: 1;
+    height: 100%;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-end;
+}
+
+.chart-bar-area {
+    height: 90%;
+    width: 100%;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    position: relative;
+}
+
+.chart-bar {
+    width: 55%;
+    max-width: 42px;
+    min-height: 3px;
+    background: #3b82f6;
+    border-radius: 6px 6px 0 0;
+    transition: 0.3s;
+}
+
+.chart-bar:hover {
+    background: #1d4ed8;
+}
+
+.chart-value {
+    display: none;
+    position: absolute;
+    bottom: calc(100% + 5px);
+    background: #111827;
+    color: white;
+    font-size: 11px;
+    padding: 6px;
+    border-radius: 5px;
+    white-space: nowrap;
+}
+
+.chart-item:hover .chart-value {
+    display: block;
+}
+
+.chart-label {
+    margin-top: 10px;
+    padding-bottom: 10px;
+    color: #6b7280;
+    font-size: 12px;
+}
+
+/* Recent Orders */
+
+.dashboard-section-heading a {
+    color: #2563eb;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 13px;
+}
+
+.recent-orders-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.recent-orders-table {
+    width: 100%;
+    min-width: 750px;
+    border-collapse: collapse;
+}
+
+.recent-orders-table th {
+    background: #f9fafb;
+    color: #6b7280;
+    text-align: left;
+    font-size: 12px;
+    padding: 15px 12px;
+}
+
+.recent-orders-table td {
+    padding: 15px 12px;
+    font-size: 13px;
+    border-bottom: 1px solid #f1f5f9;
+}
+
+.recent-customer {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.recent-customer strong {
+    color: #111827;
+}
+
+.recent-customer small {
+    color: #9ca3af;
+}
+
+.recent-order-amount {
+    font-weight: 700;
+}
+
+.recent-status {
+    display: inline-block;
+    padding: 6px 10px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 600;
+    background: #f3f4f6;
+    color: #374151;
+}
+
+.payment-paid {
+    background: #d1fae5;
+    color: #047857;
+}
+
+.payment-pending {
+    background: #fef3c7;
+    color: #92400e;
+}
+
+.order-status {
+    background: #dbeafe;
+    color: #1d4ed8;
+}
+
+.empty-orders {
+    text-align: center;
+    color: #9ca3af;
+    padding: 30px !important;
+}
+
+/* Responsive */
+
+@media (max-width: 650px) {
+    .dashboard-chart-card,
+    .dashboard-recent-orders {
+        padding: 16px;
+    }
+
+    .monthly-chart {
+        gap: 5px;
+        height: 210px;
+    }
+
+    .chart-label {
+        font-size: 10px;
+    }
+}
+

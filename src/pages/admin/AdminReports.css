@@ -1,0 +1,426 @@
+
+/* =====================================
+   ADMIN REPORTS MAIN CONTAINER
+===================================== */
+
+.admin-reports {
+    width: 100%;
+    min-height: 100vh;
+    padding: 25px;
+    box-sizing: border-box;
+    background: #f8fafc;
+    color: #1e293b;
+    font-family: inherit;
+}
+
+/* =====================================
+   HEADER
+===================================== */
+
+.reports-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.reports-header h2 {
+    font-size: 27px;
+    font-weight: 700;
+    color: #0f172a;
+    margin: 0 0 7px;
+}
+
+.reports-header p {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0;
+}
+
+/* Export Button */
+
+.export-btn {
+    border: none;
+    padding: 11px 20px;
+    border-radius: 7px;
+    background: #4f46e5;
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s ease;
+    white-space: nowrap;
+}
+
+.export-btn:hover {
+    background: #4338ca;
+    transform: translateY(-1px);
+}
+
+/* =====================================
+   FILTER SECTION
+===================================== */
+
+.reports-filters {
+    display: flex;
+    align-items: flex-end;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding: 20px;
+    margin-bottom: 25px;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+}
+
+.reports-filters div {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.reports-filters label {
+    font-size: 13px;
+    font-weight: 600;
+    color: #475569;
+}
+
+.reports-filters select {
+    min-width: 150px;
+    padding: 11px 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 7px;
+    outline: none;
+    background: #ffffff;
+    color: #1e293b;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.reports-filters select:focus {
+    border-color: #4f46e5;
+    box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.1);
+}
+
+/* Refresh Button */
+
+.refresh-btn {
+    padding: 11px 20px;
+    border: none;
+    border-radius: 7px;
+    background: #e2e8f0;
+    color: #334155;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.refresh-btn:hover {
+    background: #cbd5e1;
+}
+
+.refresh-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* =====================================
+   ERROR MESSAGE
+===================================== */
+
+.error-message {
+    display: flex;
+    align-items: center;
+    padding: 14px 16px;
+    margin-bottom: 20px;
+    background: #fee2e2;
+    border: 1px solid #fecaca;
+    border-radius: 8px;
+    color: #b91c1c;
+    font-size: 14px;
+}
+
+/* =====================================
+   OVERVIEW CARDS
+===================================== */
+
+.reports-overview {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 16px;
+    margin-bottom: 25px;
+}
+
+.report-card {
+    min-width: 0;
+    padding: 22px 18px;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    transition: 0.2s ease;
+}
+
+.report-card:hover {
+    border-color: #c7d2fe;
+    box-shadow: 0 4px 12px rgba(15, 23, 42, 0.05);
+    transform: translateY(-2px);
+}
+
+.report-card h3 {
+    margin: 0 0 12px;
+    color: #64748b;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.report-card p {
+    margin: 0;
+    color: #1e293b;
+    font-size: 23px;
+    font-weight: 700;
+    overflow-wrap: anywhere;
+}
+
+/* =====================================
+   REPORT SECTIONS
+===================================== */
+
+.reports-section {
+    padding: 22px;
+    margin-bottom: 25px;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+}
+
+.reports-section h3 {
+    margin: 0 0 20px;
+    color: #1e293b;
+    font-size: 19px;
+    font-weight: 700;
+}
+
+.reports-section > p {
+    margin: 0;
+    padding: 12px 0;
+    color: #94a3b8;
+    font-size: 14px;
+}
+
+/* =====================================
+   SALES LIST
+===================================== */
+
+.sales-list {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+
+.sales-list > div {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    padding: 15px 8px;
+    border-bottom: 1px solid #e2e8f0;
+    font-size: 14px;
+}
+
+.sales-list > div:last-child {
+    border-bottom: none;
+}
+
+.sales-list span:first-child {
+    color: #475569;
+}
+
+.sales-list span:last-child {
+    color: #059669;
+    font-weight: 700;
+}
+
+/* =====================================
+   TABLE CONTAINER
+===================================== */
+
+.table-container {
+    width: 100%;
+    overflow-x: auto;
+    border-radius: 7px;
+}
+
+.table-container table {
+    width: 100%;
+    min-width: 600px;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.table-container thead {
+    background: #f8fafc;
+}
+
+.table-container th {
+    padding: 15px 14px;
+    color: #475569;
+    font-size: 13px;
+    font-weight: 600;
+    text-align: left;
+    white-space: nowrap;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.table-container td {
+    padding: 15px 14px;
+    color: #334155;
+    font-size: 13px;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.table-container tbody tr {
+    transition: background 0.2s ease;
+}
+
+.table-container tbody tr:hover {
+    background: #f8fafc;
+}
+
+.table-container tbody tr:last-child td {
+    border-bottom: none;
+}
+
+/* =====================================
+   LOADING SECTION
+===================================== */
+
+.reports-loading {
+    min-height: 60vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    color: #64748b;
+}
+
+.reports-loading p {
+    margin: 0;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.reports-spinner {
+    width: 42px;
+    height: 42px;
+    border: 4px solid #e2e8f0;
+    border-top-color: #4f46e5;
+    border-radius: 50%;
+    animation: reports-spin 0.8s linear infinite;
+}
+
+@keyframes reports-spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* =====================================
+   RESPONSIVE DESIGN
+===================================== */
+
+@media (max-width: 1200px) {
+    .reports-overview {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 768px) {
+
+    .admin-reports {
+        padding: 15px;
+    }
+
+    .reports-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .reports-header h2 {
+        font-size: 23px;
+    }
+
+    .export-btn {
+        width: 100%;
+    }
+
+    .reports-filters {
+        align-items: stretch;
+        flex-direction: column;
+        padding: 15px;
+    }
+
+    .reports-filters div {
+        width: 100%;
+    }
+
+    .reports-filters select {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .refresh-btn {
+        width: 100%;
+    }
+
+    .reports-overview {
+        gap: 12px;
+    }
+
+    .report-card {
+        padding: 17px 13px;
+    }
+
+    .report-card h3 {
+        font-size: 12px;
+    }
+
+    .report-card p {
+        font-size: 19px;
+    }
+
+    .reports-section {
+        padding: 15px;
+    }
+
+    .reports-section h3 {
+        font-size: 17px;
+    }
+
+    .table-container th,
+    .table-container td {
+        padding: 12px;
+    }
+}
+
+@media (max-width: 420px) {
+
+    .reports-overview {
+        grid-template-columns: 1fr;
+    }
+
+    .report-card {
+        padding: 18px;
+    }
+
+    .report-card p {
+        font-size: 21px;
+    }
+
+    .sales-list > div {
+        font-size: 13px;
+    }
+}
