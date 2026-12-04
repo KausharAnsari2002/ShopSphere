@@ -38,17 +38,17 @@ function AdminDashboard() {
                     dashboardResponse
                 ] = await Promise.all([
 
-                    fetch("http://localhost:8080/api/products"),
+                    fetch("https://shopsphere-backend-tzq1.vercel.app/api/products"),
 
-                    fetch("http://localhost:8080/api/orders/all", {
+                    fetch("https://shopsphere-backend-tzq1.vercel.app/api/orders/all", {
                         headers
                     }),
 
-                    fetch("http://localhost:8080/api/users", {
+                    fetch("https://shopsphere-backend-tzq1.vercel.app/api/users", {
                         headers
                     }),
 
-                    fetch("http://localhost:8080/api/admin/dashboard", {
+                    fetch("https://shopsphere-backend-tzq1.vercel.app/api/admin/dashboard", {
                         headers
                     })
 

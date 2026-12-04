@@ -42,7 +42,7 @@ function AdminProducts() {
         }
 
         // Locally uploaded image
-        return `http://localhost:8080/images/${imageUrl.replace(/^\/+/, "")}`;
+        return `https://shopsphere-backend-tzq1.vercel.app/images/${imageUrl.replace(/^\/+/, "")}`;
     };
 
     // Fetch products

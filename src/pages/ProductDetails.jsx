@@ -16,7 +16,7 @@ function ProductDetails() {
 
     useEffect(() => {
 
-        fetch(`http://localhost:8080/api/products/${id}`)
+        fetch(`https://shopsphere-backend-tzq1.vercel.app/api/products/${id}`)
             .then((res) => {
                 if (!res.ok) {
                     throw new Error("Product not found");
@@ -50,7 +50,7 @@ function ProductDetails() {
             setAddingToCart(true);
 
             const response = await fetch(
-                "http://localhost:8080/api/cart/add",
+                "https://shopsphere-backend-tzq1.vercel.app/api/cart/add",
                 {
                     method: "POST",
                     headers: {
@@ -88,7 +88,7 @@ function ProductDetails() {
         <div className="product-details">
 
             <img
-                src={`http://localhost:8080/images/${product.image}`}
+                src={`https://shopsphere-backend-tzq1.vercel.app/images/${product.image}`}
                 alt={product.name}
                 className="product-image"
             />

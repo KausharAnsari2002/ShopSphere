@@ -51,7 +51,7 @@ function Register() {
             setLoading(true);
 
             const response = await fetch(
-                "http://localhost:8080/api/auth/register",
+                "https://shopsphere-backend-tzq1.vercel.app/api/auth/register",
                 {
                     method: "POST",
                     headers: {

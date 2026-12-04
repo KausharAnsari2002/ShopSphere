@@ -45,7 +45,7 @@ function AdminOrderDetails() {
             }
 
             const response = await fetch(
-                `http://localhost:8080/api/orders/admin/${orderId}`,
+                `https://shopsphere-backend-tzq1.vercel.app/api/orders/admin/${orderId}`,
                 {
                     method: "GET",
                     headers: {
@@ -108,7 +108,7 @@ function AdminOrderDetails() {
             }
 
             const response = await fetch(
-                `http://localhost:8080/api/orders/update-status/${orderId}`,
+                `https://shopsphere-backend-tzq1.vercel.app/api/orders/update-status/${orderId}`,
                 {
                     method: "PATCH",
                     headers: {
@@ -118,6 +118,8 @@ function AdminOrderDetails() {
                     body: JSON.stringify(body)
                 }
             );
+
+            
 
             const data = await response.json();
 

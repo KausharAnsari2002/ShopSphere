@@ -71,7 +71,7 @@ function AdminReports() {
         const query = `?month=${month}&year=${year}`;
 
         window.open(
-            `http://localhost:8080/api/admin/analytics/export${query}`,
+            `https://shopsphere-backend-tzq1.vercel.app/api/admin/analytics/export${query}`,
             "_blank"
         );
     };

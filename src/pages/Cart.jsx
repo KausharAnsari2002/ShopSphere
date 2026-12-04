@@ -19,7 +19,7 @@ function Cart() {
             setLoading(true);
 
             const response = await fetch(
-                "http://localhost:8080/api/cart",
+                "https://shopsphere-backend-tzq1.vercel.app/api/cart",
                 {
                     headers: {
                         Authorization: `Bearer ${token}`
@@ -52,7 +52,7 @@ function Cart() {
     const updateQuantity = async (productId, quantity) => {
         try {
             const response = await fetch(
-                `http://localhost:8080/api/cart/${productId}`,
+                `https://shopsphere-backend-tzq1.vercel.app/api/cart/${productId}`,
                 {
                     method: "PUT",
                     headers: {
@@ -80,7 +80,7 @@ function Cart() {
     const removeProduct = async (productId) => {
         try {
             const response = await fetch(
-                `http://localhost:8080/api/cart/${productId}`,
+                `https://shopsphere-backend-tzq1.vercel.app/api/cart/${productId}`,
                 {
                     method: "DELETE",
                     headers: {
@@ -115,7 +115,7 @@ function Cart() {
 
         try {
             const response = await fetch(
-                "http://localhost:8080/api/cart/clear",
+                "https://shopsphere-backend-tzq1.vercel.app/api/cart/clear",
                 {
                     method: "DELETE",
                     headers: {
@@ -176,7 +176,7 @@ function Cart() {
                     <div className="cart-item" key={item.product._id}>
 
                         <img
-                            src={`http://localhost:8080/images/${item.product.image}`}
+                            src={`https://shopsphere-backend-tzq1.vercel.app/images/${item.product.image}`}
                             alt={item.product.name}
                         />
 

@@ -20,7 +20,7 @@ function OrderDetails() {
     const fetchOrderDetails = async () => {
         try {
             const response = await fetch(
-                `http://localhost:8080/api/orders/${orderId}`,
+                `https://shopsphere-backend-tzq1.vercel.app/api/orders/${orderId}`,
                 {
                     headers: {
                         Authorization: `Bearer ${token}`
@@ -45,7 +45,7 @@ function OrderDetails() {
     const fetchOrderStatusHistory = async () => {
         try {
             const response = await fetch(
-                `http://localhost:8080/api/orders/${orderId}/history`,
+                `https://shopsphere-backend-tzq1.vercel.app/api/orders/${orderId}/history`,
                 {
                     headers: {
                         Authorization: `Bearer ${token}`
@@ -96,7 +96,7 @@ function OrderDetails() {
             setError("");
 
             const response = await fetch(
-                `http://localhost:8080/api/orders/cancel/${orderId}`,
+                `https://shopsphere-backend-tzq1.vercel.app/api/orders/cancel/${orderId}`,
                 {
                     method: "PATCH",
                     headers: {

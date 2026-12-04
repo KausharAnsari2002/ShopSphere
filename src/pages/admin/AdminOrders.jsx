@@ -21,7 +21,7 @@ function AdminOrders() {
             const token = localStorage.getItem("token");
 
             const response = await fetch(
-                "http://localhost:8080/api/orders/all",
+                "https://shopsphere-backend-tzq1.vercel.app/api/orders/all",
                 {
                     method: "GET",
                     headers: {

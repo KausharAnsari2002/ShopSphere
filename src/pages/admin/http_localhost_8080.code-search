@@ -1,0 +1,132 @@
+# Query: http://localhost:8080
+# Flags: CaseSensitive WordMatch RegExp
+# ContextLines: 1
+
+29 results - 13 files
+
+frontend\src\pages\Cart.jsx:
+   21              const response = await fetch(
+   22:                 "https://shopsphere-backend-tzq1.vercel.app/api/cart"
+   23                  {
+
+   54              const response = await fetch(
+   55:                 `https://shopsphere-backend-tzq1.vercel.app/api/cart/${productId}`
+   56                  {
+
+   82              const response = await fetch(
+   83:                 `https://shopsphere-backend-tzq1.vercel.app/api/cart/${productId}`
+   84                  {
+
+  117              const response = await fetch(
+  118:                 "https://shopsphere-backend-tzq1.vercel.app/api/cart/clear"
+  119                  {
+
+  178                          <img
+  179:                             src={`https://shopsphere-backend-tzq1.vercel.app/images/${item.product.image}`}
+  180                              alt={item.product.name}
+
+frontend\src\pages\Checkout.jsx:
+   38                  const response = await axios.get(
+   39:                    "https://shopsphere-backend-tzq1.vercel.app/api/cart"
+   40                      {
+
+  101              const response = await axios.post(
+  102:                 "https://shopsphere-backend-tzq1.vercel.app/api/orders/place"
+  103                  {
+
+frontend\src\pages\MyOrders.jsx:
+   22              const response = await fetch(
+   23:                 "https://shopsphere-backend-tzq1.vercel.app/api/orders/my-orders"
+   24                  {
+
+  106              const response = await fetch(
+  107:                 `https://shopsphere-backend-tzq1.vercel.app/api/orders/cancel/${orderId}`
+  108                  {
+
+  225                                      <img
+  226:                                         src={`https://shopsphere-backend-tzq1.vercel.app/images/${product.image}`}
+  227                                          alt={product.name}
+
+frontend\src\pages\OrderDetails.jsx:
+  22              const response = await fetch(
+  23:                `https://shopsphere-backend-tzq1.vercel.app/api/orders/${orderId}`
+  24                  {
+
+  47              const response = await fetch(
+  48:                 `https://shopsphere-backend-tzq1.vercel.app/api/orders/${orderId}/history`
+  49                  {
+
+  98              const response = await fetch(
+  99:                 `https://shopsphere-backend-tzq1.vercel.app/api/orders/cancel/${orderId}`
+  100                  {
+
+frontend\src\pages\ProductDetails.jsx:
+  18  
+  19:         fetch(`https://shopsphere-backend-tzq1.vercel.app/api/products/${id}`)
+  20              .then((res) => {
+
+  52              const response = await fetch(
+  53:                 "https://shopsphere-backend-tzq1.vercel.app/api/cart/add"
+  54                  {
+
+  90              <img
+  91:                 src={`https://shopsphere-backend-tzq1.vercel.app/images/${product.image}`}
+  92                  alt={product.name}
+
+frontend\src\pages\Products.jsx:
+   34  
+   35:         return `https://shopsphere-backend-tzq1.vercel.app/images/${trimmedImage.replace(/^\/+/, "")}`;
+   36      };
+
+  226              const response = await fetch(
+  227:                 "https://shopsphere-backend-tzq1.vercel.app/api/cart/add"
+  228                  {
+
+frontend\src\pages\Register.jsx:
+  53              const response = await fetch(
+  54:                 "https://shopsphere-backend-tzq1.vercel.app/api/auth/register"
+  55                  {
+
+frontend\src\pages\admin\AdminDashboard.jsx:
+  40  
+  41:                     fetch("https://shopsphere-backend-tzq1.vercel.app/api/products")
+  42  
+  43:                     fetch("https://shopsphere-backend-tzq1.vercel.app/api/orders/all", {
+  44                          headers
+
+  46  
+  47:                     fetch("https://shopsphere-backend-tzq1.vercel.app/api/users", {
+  48                          headers
+
+  50  
+  51:                     fetch("https://shopsphere-backend-tzq1.vercel.app/api/admin/dashboard", {
+  52                          headers
+
+frontend\src\pages\admin\AdminOrderDetails.jsx:
+   47              const response = await fetch(
+   48:                 `https://shopsphere-backend-tzq1.vercel.app/api/orders/admin/${orderId}`
+   49                  {
+
+  110              const response = await fetch(
+  111:                 `https://shopsphere-backend-tzq1.vercel.app/api/orders/update-status/${orderId}`
+  112                  {
+
+frontend\src\pages\admin\AdminOrders.jsx:
+  23              const response = await fetch(
+  24:                 "https://shopsphere-backend-tzq1.vercel.app/api/orders/all"
+  25                  {
+
+frontend\src\pages\admin\AdminProducts.jsx:
+  44          // Locally uploaded image
+  45:         return `https://shopsphere-backend-tzq1.vercel.app/images/${imageUrl.replace(/^\/+/, "")}`;
+  46      };
+
+frontend\src\pages\admin\AdminReports.jsx:
+  73          window.open(
+  74:             `https://shopsphere-backend-tzq1.vercel.app/api/admin/analytics/export${query}`
+  75              "_blank"
+
+frontend\src\utils\adminApi.js:
+  1  
+  2: const API_URL = "https://shopsphere-backend-tzq1.vercel.app/api";
+  3  
