@@ -46,7 +46,7 @@ function Products() {
                 setError("");
 
                 const response = await fetch(
-                    "https://shopsphere-bd-gamma.vercel.app/api/products"
+                    "https://shopsphere-backend-i74b.vercel.app/api/products"
                 );
 
                 if (!response.ok) {

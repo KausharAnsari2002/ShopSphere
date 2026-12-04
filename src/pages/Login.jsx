@@ -18,7 +18,7 @@ function Login() {
             setLoading(true);
 
             const response = await fetch(
-                "https://shopsphere-bd-gamma.vercel.app/api/auth/login",
+                "https://shopsphere-backend-i74b.vercel.app/api/auth/login",
                 {
                     method: "POST",
                     headers: {
