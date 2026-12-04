@@ -46,7 +46,7 @@ function Products() {
                 setError("");
 
                 const response = await fetch(
-                    "https://shopsphere-backend-i74b.vercel.app/api/products"
+                   "https://shopsphere-bd-gamma.vercel.app/api/products"
                 );
 
                 if (!response.ok) {
@@ -57,6 +57,8 @@ function Products() {
 
                 const data = await response.json();
 
+
+                
                 if (Array.isArray(data.products)) {
                     setProducts(data.products);
                 } else if (Array.isArray(data)) {
