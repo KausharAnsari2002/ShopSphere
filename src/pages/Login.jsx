@@ -4,7 +4,6 @@ import { useNavigate } from "react-router-dom";
 import "./Login.css";
 
 function Login() {
-
     const navigate = useNavigate();
 
     const [email, setEmail] = useState("");
@@ -19,20 +18,23 @@ function Login() {
 
             const response = await fetch(
                 "https://shopsphere-bd-gamma.vercel.app/api/auth/login",
-                 
                 {
                     method: "POST",
                     headers: {
-                        "Content-Type": "application/json"
+                        "Content-Type": "application/json",
                     },
                     body: JSON.stringify({
-                        email,
-                        password
-                    })
+                        email: email,
+                        password: password,
+                    }),
                 }
             );
 
             const data = await response.json();
+
+            // Check API response
+            console.log("STATUS:", response.status);
+            console.log("RESPONSE:", data);
 
             if (!response.ok) {
                 alert(data.message || "Login failed");
@@ -54,8 +56,6 @@ function Login() {
             console.log("User Role:", data.user?.role);
 
             alert("Login successful!");
-            alert(data.user?.role);
-            
 
             // Role Based Navigation
             if (data.user?.role?.toLowerCase() === "admin") {
@@ -65,14 +65,11 @@ function Login() {
             }
 
         } catch (error) {
-
             console.error("Login Error:", error);
             alert("Something went wrong. Please try again.");
 
         } finally {
-
             setLoading(false);
-
         }
     };
 

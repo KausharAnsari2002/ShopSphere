@@ -20,7 +20,7 @@ function MyOrders() {
             setLoading(true);
 
             const response = await fetch(
-                "https://shopsphere-backend-tzq1.vercel.app/api/orders/my-orders",
+                "https://shopsphere-bd-gamma.vercel.app/api/orders/my-orders",
                 {
                     headers: {
                         Authorization: `Bearer ${token}`
@@ -104,7 +104,7 @@ function MyOrders() {
             setCancellingOrderId(orderId);
 
             const response = await fetch(
-                `https://shopsphere-backend-tzq1.vercel.app/api/orders/cancel/${orderId}`,
+                `https://shopsphere-bd-gamma.vercel.app/api/orders/cancel/${orderId}`,
                 {
                     method: "PATCH",
                     headers: {
@@ -223,7 +223,7 @@ function MyOrders() {
                                 >
 
                                     <img
-                                        src={`https://shopsphere-backend-tzq1.vercel.app/images/${product.image}`}
+                                        src={`https://shopsphere-bd-gamma.vercel.app/images/${product.image}`}
                                         alt={product.name}
                                     />
 

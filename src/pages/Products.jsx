@@ -32,7 +32,7 @@ function Products() {
             return trimmedImage;
         }
 
-        return `https://shopsphere-backend-tzq1.vercel.app/images/${trimmedImage.replace(/^\/+/, "")}`;
+        return `https://shopsphere-bd-gamma.vercel.app/images/${trimmedImage.replace(/^\/+/, "")}`;
     };
 
     // Fetch all products
@@ -226,7 +226,7 @@ function Products() {
             }));
 
             const response = await fetch(
-                "https://shopsphere-backend-tzq1.vercel.app/api/cart/add",
+                "https://shopsphere-bd-gamma.vercel.app/api/cart/add",
                 {
                     method: "POST",
                     headers: {
