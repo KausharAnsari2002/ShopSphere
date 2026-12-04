@@ -18,7 +18,7 @@ function Login() {
             setLoading(true);
 
             const response = await fetch(
-                "http://localhost:8080/api/auth/login",
+                "https://shopsphere-bd-gamma.vercel.app/api/auth/login",
                 {
                     method: "POST",
                     headers: {
@@ -53,6 +53,8 @@ function Login() {
             console.log("User Role:", data.user?.role);
 
             alert("Login successful!");
+            alert(data.user?.role);
+            
 
             // Role Based Navigation
             if (data.user?.role?.toLowerCase() === "admin") {
