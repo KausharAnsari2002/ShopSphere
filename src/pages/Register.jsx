@@ -4,7 +4,6 @@ import { useNavigate, Link } from "react-router-dom";
 import "./Register.css";
 
 function Register() {
-
     const navigate = useNavigate();
 
     const [fullName, setFullName] = useState("");
@@ -16,13 +15,11 @@ function Register() {
     const handleRegister = async (e) => {
         e.preventDefault();
 
-        // Validate full name
         if (fullName.trim().length < 2) {
             alert("Please enter a valid full name.");
             return;
         }
 
-        // Validate email
         const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
         if (!emailPattern.test(email.trim())) {
@@ -30,7 +27,6 @@ function Register() {
             return;
         }
 
-        // Validate password
         if (password.length < 8) {
             alert("Password must contain at least 8 characters.");
             return;
@@ -41,7 +37,6 @@ function Register() {
             return;
         }
 
-        // Check password match
         if (password !== confirmPassword) {
             alert("Password and Confirm Password do not match!");
             return;
@@ -51,7 +46,7 @@ function Register() {
             setLoading(true);
 
             const response = await fetch(
-                "https://shopsphere-backend-tzq1.vercel.app/api/auth/register",
+                "https://shopsphere-bd-gamma.vercel.app/api/auth/login",
                 {
                     method: "POST",
                     headers: {
@@ -73,7 +68,6 @@ function Register() {
             }
 
             alert("Registration successful! Please login.");
-
             navigate("/login");
 
         } catch (error) {
@@ -86,18 +80,15 @@ function Register() {
 
     return (
         <div className="register-container">
-
             <form
                 className="register-form"
                 onSubmit={handleRegister}
             >
-
                 <h2>Create Account</h2>
 
                 <p>Join ShopSphere today!</p>
 
                 <label>Full Name</label>
-
                 <input
                     type="text"
                     placeholder="Enter your full name"
@@ -109,7 +100,6 @@ function Register() {
                 />
 
                 <label>Email Address</label>
-
                 <input
                     type="email"
                     placeholder="Enter your email"
@@ -119,7 +109,6 @@ function Register() {
                 />
 
                 <label>Password</label>
-
                 <input
                     type="password"
                     placeholder="Create a password"
@@ -130,7 +119,6 @@ function Register() {
                 />
 
                 <label>Confirm Password</label>
-
                 <input
                     type="password"
                     placeholder="Confirm your password"
@@ -148,9 +136,7 @@ function Register() {
                     Already have an account?{" "}
                     <Link to="/login">Login</Link>
                 </p>
-
             </form>
-
         </div>
     );
 }
