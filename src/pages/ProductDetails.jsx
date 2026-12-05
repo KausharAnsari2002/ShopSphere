@@ -16,7 +16,7 @@ function ProductDetails() {
 
     useEffect(() => {
 
-        fetch(`https://shop-sphere-3gp9.vercel.app/app/api/products/${id}`)
+        fetch(`https://shopsphere-bd-gamma.vercel.app/app/api/products/${id}`)
             .then((res) => {
                 if (!res.ok) {
                     throw new Error("Product not found");
@@ -50,7 +50,7 @@ function ProductDetails() {
             setAddingToCart(true);
 
             const response = await fetch(
-                https://shop-sphere-3gp9.vercel.app/app/api/cart/add",
+                https://shopsphere-bd-gamma.vercel.app/app/api/cart/add",
                 {
                     method: "POST",
                     headers: {
@@ -88,7 +88,7 @@ function ProductDetails() {
         <div className="product-details">
 
             <img
-                src={`https://shop-sphere-3gp9.vercel.app/app/images/${product.image}`}
+                src={`https://shopsphere-bd-gamma.vercel.app/app/images/${product.image}`}
                 alt={product.name}
                 className="product-image"
             />

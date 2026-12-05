@@ -36,7 +36,7 @@ function Checkout() {
                 const token = localStorage.getItem("token");
 
                 const response = await axios.get(
-                    https://shop-sphere-3gp9.vercel.app/app/api/cart",
+                    https://shopsphere-bd-gamma.vercel.app/app/api/cart",
                     {
                         headers: {
                             Authorization: `Bearer ${token}`
@@ -99,7 +99,7 @@ function Checkout() {
             const token = localStorage.getItem("token");
 
             const response = await axios.post(
-                https://shop-sphere-3gp9.vercel.app/app/api/orders/place",
+                https://shopsphere-bd-gamma.vercel.app/app/api/orders/place",
                 {
                     paymentMethod,
                     shippingAddress

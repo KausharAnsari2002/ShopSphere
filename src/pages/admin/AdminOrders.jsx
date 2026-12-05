@@ -21,7 +21,7 @@ function AdminOrders() {
             const token = localStorage.getItem("token");
 
             const response = await fetch(
-                https://shop-sphere-3gp9.vercel.app/app/api/orders/all",
+                https://shopsphere-bd-gamma.vercel.app/app/api/orders/all",
                 {
                     method: "GET",
                     headers: {

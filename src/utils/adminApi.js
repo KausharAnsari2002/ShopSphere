@@ -1,5 +1,5 @@
 
-const API_URL = "https://shop-sphere-3gp9.vercel.app/app/api";
+const API_URL = "https://shopsphere-bd-gamma.vercel.app/app/api";
 
 export const adminFetch = async (endpoint, options = {}) => {
     const token = localStorage.getItem("token");

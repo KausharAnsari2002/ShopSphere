@@ -10,28 +10,30 @@ function Login() {
     const [password, setPassword] = useState("");
     const [loading, setLoading] = useState(false);
 
+    const API_URL = "https://shopsphere-bd-gamma.vercel.app";
+
     const handleLogin = async (e) => {
         e.preventDefault();
 
         try {
             setLoading(true);
 
-           const API_URL = "https://shop-sphere-3gp9.vercel.app/app/api";
-
-            const response = await fetch(`${API_URL}/auth/login`, {
-                method: "POST",
-                headers: {
-                    "Content-Type": "application/json",
-                },
-                body: JSON.stringify({
-                    email: email,
-                    password: password,
-                }),
-            });
+            const response = await fetch(
+                `${API_URL}/api/auth/login`,
+                {
+                    method: "POST",
+                    headers: {
+                        "Content-Type": "application/json",
+                    },
+                    body: JSON.stringify({
+                        email: email.trim().toLowerCase(),
+                        password: password,
+                    }),
+                }
+            );
 
             const data = await response.json();
 
-            // Check API response
             console.log("STATUS:", response.status);
             console.log("RESPONSE:", data);
 
@@ -41,7 +43,9 @@ function Login() {
             }
 
             // Store JWT token
-            localStorage.setItem("token", data.token);
+            if (data.token) {
+                localStorage.setItem("token", data.token);
+            }
 
             // Store user details
             if (data.user) {
@@ -56,7 +60,7 @@ function Login() {
 
             alert("Login successful!");
 
-            // Role Based Navigation
+            // Role-based navigation
             if (data.user?.role?.toLowerCase() === "admin") {
                 navigate("/admin/orders");
             } else {
@@ -65,7 +69,7 @@ function Login() {
 
         } catch (error) {
             console.error("Login Error:", error);
-            alert("Something went wrong. Please try again.");
+            alert("Unable to connect to server. Please try again.");
 
         } finally {
             setLoading(false);
@@ -74,9 +78,10 @@ function Login() {
 
     return (
         <div className="login-container">
-
-            <form className="login-form" onSubmit={handleLogin}>
-
+            <form
+                className="login-form"
+                onSubmit={handleLogin}
+            >
                 <h2>Welcome Back!</h2>
 
                 <p>Login to your ShopSphere account</p>
@@ -104,9 +109,7 @@ function Login() {
                 <button type="submit" disabled={loading}>
                     {loading ? "Logging in..." : "Login"}
                 </button>
-
             </form>
-
         </div>
     );
 }

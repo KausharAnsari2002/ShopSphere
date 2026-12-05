@@ -12,7 +12,7 @@ function Register() {
     const [confirmPassword, setConfirmPassword] = useState("");
     const [loading, setLoading] = useState(false);
 
-    const API_URL = "https://shop-sphere-3gp9.vercel.app";
+    const API_URL = "https://shopsphere-bd-gamma.vercel.app";
 
     const handleRegister = async (e) => {
         e.preventDefault();

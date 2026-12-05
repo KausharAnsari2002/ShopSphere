@@ -32,7 +32,7 @@ function Products() {
             return trimmedImage;
         }
 
-        return `https://shop-sphere-3gp9.vercel.app/app/images/${trimmedImage.replace(/^\/+/, "")}`;
+        return `https://shopsphere-bd-gamma.vercel.app/app/images/${trimmedImage.replace(/^\/+/, "")}`;
     };
 
     // Fetch all products
@@ -46,7 +46,7 @@ function Products() {
                 setError("");
 
                 const response = await fetch(
-                   https://shop-sphere-3gp9.vercel.app/app/api/products"
+                   https://shopsphere-bd-gamma.vercel.app/app/api/products"
                 );
 
                 if (!response.ok) {
@@ -226,7 +226,7 @@ function Products() {
             }));
 
             const response = await fetch(
-                https://shop-sphere-3gp9.vercel.app/app/api/cart/add",
+                https://shopsphere-bd-gamma.vercel.app/app/api/cart/add",
                 {
                     method: "POST",
                     headers: {
