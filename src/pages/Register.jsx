@@ -12,6 +12,8 @@ function Register() {
     const [confirmPassword, setConfirmPassword] = useState("");
     const [loading, setLoading] = useState(false);
 
+    const API_URL = "https://shop-sphere-3gp9.vercel.app";
+
     const handleRegister = async (e) => {
         e.preventDefault();
 
@@ -46,17 +48,17 @@ function Register() {
             setLoading(true);
 
             const response = await fetch(
-                https://shop-sphere-3gp9.vercel.app/app/api/auth/login",
+                `${API_URL}/api/auth/register`,
                 {
                     method: "POST",
                     headers: {
-                        "Content-Type": "application/json"
+                        "Content-Type": "application/json",
                     },
                     body: JSON.stringify({
                         fullName: fullName.trim(),
                         email: email.trim().toLowerCase(),
-                        password
-                    })
+                        password,
+                    }),
                 }
             );
 
@@ -72,7 +74,7 @@ function Register() {
 
         } catch (error) {
             console.error("Register Error:", error);
-            alert("Something went wrong. Please try again.");
+            alert("Unable to connect to server. Please try again.");
         } finally {
             setLoading(false);
         }
@@ -85,7 +87,6 @@ function Register() {
                 onSubmit={handleRegister}
             >
                 <h2>Create Account</h2>
-
                 <p>Join ShopSphere today!</p>
 
                 <label>Full Name</label>
