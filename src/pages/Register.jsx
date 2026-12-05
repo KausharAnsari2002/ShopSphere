@@ -46,7 +46,7 @@ function Register() {
             setLoading(true);
 
             const response = await fetch(
-                "https://shopsphere-bd-gamma.vercel.app/api/auth/login",
+                https://shop-sphere-3gp9.vercel.app/app/api/auth/login",
                 {
                     method: "POST",
                     headers: {

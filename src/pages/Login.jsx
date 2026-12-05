@@ -16,19 +16,18 @@ function Login() {
         try {
             setLoading(true);
 
-            const response = await fetch(
-                "https://shopsphere-bd-gamma.vercel.app/api/auth/login",
-                {
-                    method: "POST",
-                    headers: {
-                        "Content-Type": "application/json",
-                    },
-                    body: JSON.stringify({
-                        email: email,
-                        password: password,
-                    }),
-                }
-            );
+           const API_URL = "https://shop-sphere-3gp9.vercel.app/app/api";
+
+            const response = await fetch(`${API_URL}/auth/login`, {
+                method: "POST",
+                headers: {
+                    "Content-Type": "application/json",
+                },
+                body: JSON.stringify({
+                    email: email,
+                    password: password,
+                }),
+            });
 
             const data = await response.json();
 

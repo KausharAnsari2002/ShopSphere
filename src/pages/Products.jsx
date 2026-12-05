@@ -46,7 +46,7 @@ function Products() {
                 setError("");
 
                 const response = await fetch(
-                   "https://shopsphere-bd-gamma.vercel.app/api/products"
+                   https://shop-sphere-3gp9.vercel.app/app/api/products"
                 );
 
                 if (!response.ok) {
@@ -226,7 +226,7 @@ function Products() {
             }));
 
             const response = await fetch(
-                "https://shopsphere-bd-gamma.vercel.app/api/cart/add",
+                https://shop-sphere-3gp9.vercel.app/app/api/cart/add",
                 {
                     method: "POST",
                     headers: {

@@ -20,7 +20,7 @@ function MyOrders() {
             setLoading(true);
 
             const response = await fetch(
-                "https://shopsphere-bd-gamma.vercel.app/api/orders/my-orders",
+                https://shop-sphere-3gp9.vercel.app/app/api/orders/my-orders",
                 {
                     headers: {
                         Authorization: `Bearer ${token}`

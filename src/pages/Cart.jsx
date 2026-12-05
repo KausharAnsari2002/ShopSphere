@@ -19,7 +19,7 @@ function Cart() {
             setLoading(true);
 
             const response = await fetch(
-                "https://shopsphere-bd-gamma.vercel.app/api/cart",
+                https://shop-sphere-3gp9.vercel.app/app/api/cart",
                 {
                     headers: {
                         Authorization: `Bearer ${token}`
@@ -115,7 +115,7 @@ function Cart() {
 
         try {
             const response = await fetch(
-                "https://shopsphere-bd-gamma.vercel.app/api/cart/clear",
+                https://shop-sphere-3gp9.vercel.app/app/api/cart/clear",
                 {
                     method: "DELETE",
                     headers: {
