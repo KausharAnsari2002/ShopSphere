@@ -20,7 +20,7 @@ function OrderDetails() {
     const fetchOrderDetails = async () => {
         try {
             const response = await fetch(
-                `https://shopsphere-bd-gamma.vercel.app/api/orders/${orderId}`,
+                `https://shop-sphere-3gp9.vercel.app/app/api/orders/${orderId}`,
                 {
                     headers: {
                         Authorization: `Bearer ${token}`
@@ -45,7 +45,7 @@ function OrderDetails() {
     const fetchOrderStatusHistory = async () => {
         try {
             const response = await fetch(
-                `https://shopsphere-bd-gamma.vercel.app/api/orders/${orderId}/history`,
+                `https://shop-sphere-3gp9.vercel.app/app/api/orders/${orderId}/history`,
                 {
                     headers: {
                         Authorization: `Bearer ${token}`
@@ -96,7 +96,7 @@ function OrderDetails() {
             setError("");
 
             const response = await fetch(
-                `https://shopsphere-bd-gamma.vercel.app/api/orders/cancel/${orderId}`,
+                `https://shop-sphere-3gp9.vercel.app/app/api/orders/cancel/${orderId}`,
                 {
                     method: "PATCH",
                     headers: {

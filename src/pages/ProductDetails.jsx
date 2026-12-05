@@ -16,7 +16,7 @@ function ProductDetails() {
 
     useEffect(() => {
 
-        fetch(`https://shopsphere-bd-gamma.vercel.app/api/products/${id}`)
+        fetch(`https://shop-sphere-3gp9.vercel.app/app/api/products/${id}`)
             .then((res) => {
                 if (!res.ok) {
                     throw new Error("Product not found");
@@ -88,7 +88,7 @@ function ProductDetails() {
         <div className="product-details">
 
             <img
-                src={`https://shopsphere-bd-gamma.vercel.app/images/${product.image}`}
+                src={`https://shop-sphere-3gp9.vercel.app/app/images/${product.image}`}
                 alt={product.name}
                 className="product-image"
             />

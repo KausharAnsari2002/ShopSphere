@@ -32,7 +32,7 @@ function Products() {
             return trimmedImage;
         }
 
-        return `https://shopsphere-bd-gamma.vercel.app/images/${trimmedImage.replace(/^\/+/, "")}`;
+        return `https://shop-sphere-3gp9.vercel.app/app/images/${trimmedImage.replace(/^\/+/, "")}`;
     };
 
     // Fetch all products

@@ -104,7 +104,7 @@ function MyOrders() {
             setCancellingOrderId(orderId);
 
             const response = await fetch(
-                `https://shopsphere-bd-gamma.vercel.app/api/orders/cancel/${orderId}`,
+                `https://shop-sphere-3gp9.vercel.app/app/api/orders/cancel/${orderId}`,
                 {
                     method: "PATCH",
                     headers: {
@@ -223,7 +223,7 @@ function MyOrders() {
                                 >
 
                                     <img
-                                        src={`https://shopsphere-bd-gamma.vercel.app/images/${product.image}`}
+                                        src={`https://shop-sphere-3gp9.vercel.app/app/images/${product.image}`}
                                         alt={product.name}
                                     />
 
