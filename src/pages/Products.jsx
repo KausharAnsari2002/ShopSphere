@@ -16,6 +16,9 @@ function Products() {
 
     const navigate = useNavigate();
 
+    // Backend API URL
+    const API_URL = import.meta.env.VITE_API_URL;
+
     // Get correct image URL
     const getImageUrl = (image) => {
 
@@ -32,7 +35,7 @@ function Products() {
             return trimmedImage;
         }
 
-        return `https://shopsphere-bd-gamma.vercel.app/app/images/${trimmedImage.replace(/^\/+/, "")}`;
+        return `${API_URL}/images/${trimmedImage.replace(/^\/+/, "")}`;
     };
 
     // Fetch all products
@@ -46,7 +49,7 @@ function Products() {
                 setError("");
 
                 const response = await fetch(
-                 `${import.meta.env.VITE_API_URL}/app/api/products`,
+                    `${API_URL}/api/products`
                 );
 
                 if (!response.ok) {
@@ -57,8 +60,6 @@ function Products() {
 
                 const data = await response.json();
 
-
-                
                 if (Array.isArray(data.products)) {
                     setProducts(data.products);
                 } else if (Array.isArray(data)) {
@@ -82,7 +83,7 @@ function Products() {
 
         fetchProducts();
 
-    }, []);
+    }, [API_URL]);
 
     // Get unique categories
     const categories = [
@@ -226,7 +227,7 @@ function Products() {
             }));
 
             const response = await fetch(
-                `${import.meta.env.VITE_API_URL}/app/api/cart/add`,
+                `${API_URL}/api/cart/add`,
                 {
                     method: "POST",
                     headers: {
