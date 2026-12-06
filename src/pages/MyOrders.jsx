@@ -20,7 +20,7 @@ function MyOrders() {
             setLoading(true);
 
                     const response = await fetch(
-                `${import.meta.env.VITE_API_URL}/orders/my-orders`,
+                `${import.meta.env.VITE_API_URL}/api/orders/my-orders`,
                 {
                     headers: {
                         Authorization: `Bearer ${token}`
