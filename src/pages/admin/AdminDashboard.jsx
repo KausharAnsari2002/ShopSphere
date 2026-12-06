@@ -4,6 +4,8 @@ import "./AdminDashboard.css";
 
 function AdminDashboard() {
 
+    const API_URL = import.meta.env.VITE_API_URL;
+
     const [stats, setStats] = useState({
         totalProducts: 0,
         totalOrders: 0,
@@ -25,12 +27,16 @@ function AdminDashboard() {
 
                 const token = localStorage.getItem("token");
 
+                if (!token) {
+                    throw new Error("Please login again. Authentication token not found.");
+                }
+
                 const headers = {
                     Authorization: `Bearer ${token}`,
                     "Content-Type": "application/json"
                 };
 
-                // Fetch existing APIs and analytics API together
+                // Fetch all dashboard APIs together
                 const [
                     productResponse,
                     orderResponse,
@@ -38,22 +44,26 @@ function AdminDashboard() {
                     dashboardResponse
                 ] = await Promise.all([
 
-                    fetch(https://shopsphere-bd-gamma.vercel.app/app/api/products"),
+                    fetch(`${API_URL}/api/products`),
 
-                    fetch(https://shopsphere-bd-gamma.vercel.app/app/api/orders/all", {
+                    fetch(`${API_URL}/api/orders/all`, {
+                        method: "GET",
                         headers
                     }),
 
-                    fetch(https://shopsphere-bd-gamma.vercel.app/app/api/users", {
+                    fetch(`${API_URL}/api/users`, {
+                        method: "GET",
                         headers
                     }),
 
-                    fetch(https://shopsphere-bd-gamma.vercel.app/app/api/admin/dashboard", {
+                    fetch(`${API_URL}/api/admin/dashboard`, {
+                        method: "GET",
                         headers
                     })
 
                 ]);
 
+                // Convert responses into JSON
                 const [
                     productData,
                     orderData,
@@ -109,29 +119,22 @@ function AdminDashboard() {
 
                 // Update statistics
                 setStats({
-
                     totalProducts: productData.count || 0,
-
                     totalOrders: orders.length,
-
                     totalUsers: userData.count || 0,
-
                     totalRevenue
-
                 });
 
                 // Get monthly sales and recent orders
                 const dashboard = dashboardData.dashboard || {};
 
                 setMonthlySales(dashboard.monthlySales || []);
-
                 setRecentOrders(dashboard.recentOrders || []);
 
             } catch (err) {
 
                 console.error("Dashboard Error:", err);
-
-                setError(err.message);
+                setError(err.message || "Something went wrong");
 
             } finally {
 
@@ -142,7 +145,7 @@ function AdminDashboard() {
 
         fetchDashboardData();
 
-    }, []);
+    }, [API_URL]);
 
     // Loading
     if (loading) {

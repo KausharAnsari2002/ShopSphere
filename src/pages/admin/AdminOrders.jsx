@@ -20,8 +20,8 @@ function AdminOrders() {
 
             const token = localStorage.getItem("token");
 
-            const response = await fetch(
-                https://shopsphere-bd-gamma.vercel.app/app/api/orders/all",
+                        const response = await fetch(
+                `${import.meta.env.VITE_API_URL}/api/orders/all`,
                 {
                     method: "GET",
                     headers: {

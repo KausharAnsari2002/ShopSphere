@@ -50,7 +50,7 @@ function ProductDetails() {
             setAddingToCart(true);
 
             const response = await fetch(
-                https://shopsphere-bd-gamma.vercel.app/app/api/cart/add",
+                `${import.meta.env.VITE_API_URL}/app/api/cart/add`,
                 {
                     method: "POST",
                     headers: {

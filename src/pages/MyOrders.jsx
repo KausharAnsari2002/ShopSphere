@@ -19,8 +19,8 @@ function MyOrders() {
         try {
             setLoading(true);
 
-            const response = await fetch(
-                https://shopsphere-bd-gamma.vercel.app/app/api/orders/my-orders",
+                    const response = await fetch(
+                `${import.meta.env.VITE_API_URL}/app/api/orders/my-orders`,
                 {
                     headers: {
                         Authorization: `Bearer ${token}`
