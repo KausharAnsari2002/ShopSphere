@@ -45,7 +45,7 @@ function AdminOrderDetails() {
             }
 
             const response = await fetch(
-                `https://shopsphere-bd-gamma.vercel.app/app/api/orders/admin/${orderId}`,
+                `https://shopsphere-bd-gamma.vercel.app/api/orders/admin/${orderId}`, 
                 {
                     method: "GET",
                     headers: {
@@ -108,7 +108,7 @@ function AdminOrderDetails() {
             }
 
             const response = await fetch(
-                `https://shopsphere-bd-gamma.vercel.app/app/api/orders/update-status/${orderId}`,
+                `https://shopsphere-bd-gamma.vercel.app/api/orders/update-status/${orderId}`,
                 {
                     method: "PATCH",
                     headers: {

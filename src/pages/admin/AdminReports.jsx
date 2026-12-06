@@ -71,7 +71,7 @@ function AdminReports() {
         const query = `?month=${month}&year=${year}`;
 
         window.open(
-            `https://shopsphere-bd-gamma.vercel.app/app/api/admin/analytics/export${query}`,
+            `https://shopsphere-bd-gamma.vercel.app/api/admin/analytics/export${query}`,
             "_blank"
         );
     };

@@ -52,7 +52,7 @@ function Cart() {
     const updateQuantity = async (productId, quantity) => {
         try {
             const response = await fetch(
-                `https://shopsphere-bd-gamma.vercel.app/app/api/cart/${productId}`,
+                `https://shopsphere-bd-gamma.vercel.app/api/cart/${productId}`,
                 {
                     method: "PUT",
                     headers: {
@@ -80,7 +80,7 @@ function Cart() {
     const removeProduct = async (productId) => {
         try {
             const response = await fetch(
-                `https://shopsphere-bd-gamma.vercel.app/app/api/cart/${productId}`,
+                `https://shopsphere-bd-gamma.vercel.app/api/cart/${productId}`,
                 {
                     method: "DELETE",
                     headers: {
@@ -176,7 +176,7 @@ function Cart() {
                     <div className="cart-item" key={item.product._id}>
 
                         <img
-                            src={`https://shopsphere-bd-gamma.vercel.app/app/images/${item.product.image}`}
+                            src={`https://shopsphere-bd-gamma.vercel.app/images/${item.product.image}`}
                             alt={item.product.name}
                         />
 

@@ -20,7 +20,7 @@ function MyOrders() {
             setLoading(true);
 
                     const response = await fetch(
-                `${import.meta.env.VITE_API_URL}/app/api/orders/my-orders`,
+                `${import.meta.env.VITE_API_URL}/orders/my-orders`,
                 {
                     headers: {
                         Authorization: `Bearer ${token}`
@@ -103,12 +103,13 @@ function MyOrders() {
 
             setCancellingOrderId(orderId);
 
-            const response = await fetch(
-                `https://shopsphere-bd-gamma.vercel.app/app/api/orders/cancel/${orderId}`,
+                        const response = await fetch(
+                "https://shopsphere-bd-gamma.vercel.app/api/categories",
                 {
                     method: "PATCH",
                     headers: {
-                        Authorization: `Bearer ${token}`
+                        Authorization: `Bearer ${token}`,
+                        "Content-Type": "application/json"
                     }
                 }
             );
@@ -223,7 +224,7 @@ function MyOrders() {
                                 >
 
                                     <img
-                                        src={`https://shopsphere-bd-gamma.vercel.app/app/images/${product.image}`}
+                                        src={`https://shopsphere-bd-gamma.vercel.app/images/${product.image}`}
                                         alt={product.name}
                                     />
 

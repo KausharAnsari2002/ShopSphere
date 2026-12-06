@@ -36,7 +36,7 @@ function Checkout() {
                 const token = localStorage.getItem("token");
 
                                 const response = await axios.get(
-                    `${import.meta.env.VITE_API_URL}/app/api/cart`,
+                    `${import.meta.env.VITE_API_URL}/cart`,
                     {
                         headers: {
                             Authorization: `Bearer ${token}`
@@ -99,7 +99,7 @@ function Checkout() {
             const token = localStorage.getItem("token");
 
             const response = await axios.post(
-                `${import.meta.env.VITE_API_URL}/app/api/orders/place`,
+                `${import.meta.env.VITE_API_URL}/orders/place`,
                 {
                     paymentMethod,
                     shippingAddress
