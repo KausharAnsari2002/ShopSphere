@@ -3,6 +3,8 @@ import { useEffect, useState } from "react";
 import { useParams, useNavigate } from "react-router-dom";
 import "./ProductDetails.css";
 
+const API_URL = import.meta.env.VITE_API_URL;
+
 function ProductDetails() {
 
     const { id } = useParams();
@@ -14,9 +16,10 @@ function ProductDetails() {
     const [addingToCart, setAddingToCart] = useState(false);
     const [quantity, setQuantity] = useState(1);
 
+    // Get Product Details
     useEffect(() => {
 
-        fetch(`https://shopsphere-bd-gamma.vercel.app/api/products/${id}`)
+        fetch(`${API_URL}/api/products/${id}`)
             .then((res) => {
                 if (!res.ok) {
                     throw new Error("Product not found");
@@ -50,7 +53,7 @@ function ProductDetails() {
             setAddingToCart(true);
 
             const response = await fetch(
-                `${import.meta.env.VITE_API_URL}/cart/add`,
+                `${API_URL}/api/cart/add`,
                 {
                     method: "POST",
                     headers: {
@@ -88,7 +91,7 @@ function ProductDetails() {
         <div className="product-details">
 
             <img
-                src={`https://shopsphere-bd-gamma.vercel.app/images/${product.image}`}
+                src={`${API_URL}/images/${product.image}`}
                 alt={product.name}
                 className="product-image"
             />
